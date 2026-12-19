@@ -1,0 +1,5 @@
+customtkinter
+opencv-python
+pymupdf
+scikit-image
+numpy
